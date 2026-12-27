@@ -41,7 +41,7 @@ We queried the graph to see which factors move the star score.
 | How late | Up to 5 days late costs about 0.8 stars; beyond 5 days the score falls below 2 |
 | Distance | Matters only because far orders are more often late |
 | Payment type | No effect |
-| Month by month | Satisfaction and lateness move together (r = -0.86) |
+| Month by month | Satisfaction and lateness move in opposite directions (r = -0.86) |
 
 ## Step 6. Analyse the network with Graph Data Science (section 7)
 
@@ -65,7 +65,7 @@ For three questions, a Cypher query retrieved the relevant orders and reviews fr
 
 ## Step 11. Forecast negative reviews (section 12)
 
-We trained models to predict a 1-2 star review. At checkout the forecast is weak (AUC 0.65); once delivery is known it becomes useful (AUC 0.76). The strongest predictor is the number of items in the order, which confirms the incomplete-delivery finding of step 10. Graph features added nothing to the forecast.
+We trained models to predict a 1-2 star review. At checkout the forecast is weak (AUC 0.65); once delivery is known it becomes useful (AUC 0.76). The number of items in the order is one of the three strongest predictors, roughly tied with the delay and the seller's history, which confirms the incomplete-delivery finding of step 10. Graph features added nothing to the forecast.
 
 ## Step 12. Audit the graph's quality (section 13)
 
