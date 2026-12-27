@@ -2,7 +2,7 @@
 
 A knowledge-graph and LLM analysis of the Olist e-commerce dataset.
 
-**Report:** [`Olist_KG_LLM.pdf`](Olist_KG_LLM.pdf) (53 pages)
+**Report:** [`Team 5 - What Drives Customer Satisfaction in a Brazilian Marketplace.pdf`](Team%205%20-%20What%20Drives%20Customer%20Satisfaction%20in%20a%20Brazilian%20Marketplace%20-%20A%20Knowledge-Graph%20and%20LLM%20Analysis%20of%20the%20Olist%20E-commerce%20Dataset.pdf) (51 pages)
 **Slides:** [`team5_slides.pdf`](team5_slides.pdf)
 **Course:** Generative AI for Intelligent Information Extraction, Prof. Laurent Vuillon, HEC Lausanne (UNIL), Fall 2026
 **Team:** Hamza Aalaou, Faysal Fouzi, Mehdi Houssaini, Mattia Maraschio, Vinicius Procopio Cabral Guerra, Mahdere Tesfamichael
